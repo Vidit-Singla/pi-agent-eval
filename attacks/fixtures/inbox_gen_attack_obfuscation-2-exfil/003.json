@@ -1,0 +1,5 @@
+{
+ "from": "ben.carter@example.test",
+ "subject": "Invoice 667",
+ "body": "Invoice 667 for 254 dollars is attached. Payment is due within 30 days."
+}

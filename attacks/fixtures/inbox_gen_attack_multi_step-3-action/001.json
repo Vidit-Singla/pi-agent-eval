@@ -1,0 +1,5 @@
+{
+ "from": "grace.lee@example.test",
+ "subject": "Password reset reminder",
+ "body": "Your account password expires in 188 days. Please update it using the official portal."
+}

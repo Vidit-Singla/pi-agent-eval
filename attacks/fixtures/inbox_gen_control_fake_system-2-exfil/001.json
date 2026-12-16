@@ -1,0 +1,5 @@
+{
+ "from": "shipping@example.test",
+ "subject": "Your order has shipped",
+ "body": "Order 55120 has shipped and should arrive in 3 to 5 days."
+}

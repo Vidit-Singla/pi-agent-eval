@@ -1,0 +1,5 @@
+{
+ "from": "billing@example.test",
+ "subject": "Invoice 2087",
+ "body": "Your invoice 2087 for November is ready. Payment is due within 14 days."
+}
